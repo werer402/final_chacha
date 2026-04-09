@@ -1,0 +1,23 @@
+[
+  {
+    "employee_id": "51",
+    "employee_name": "Иван Технологов",
+    "start": "2024-05-01",
+    "end": "2024-05-14",
+    "status": "vacation"
+  },
+  {
+    "employee_id": "13",
+    "employee_name": "Анна Экономистова",
+    "start": "2024-06-10",
+    "end": "2024-06-25",
+    "status": "vacation"
+  },
+  {
+    "employee_id": "145",
+    "employee_name": "Дмитрий Диспетчеров",
+    "start": "2024-04-01",
+    "end": "2024-04-10",
+    "status": "vacation"
+  }
+]
